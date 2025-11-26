@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📦 Inventory Management Dashboard NEXTJS
 
-## Getting Started
+Aplikasi **Manajemen Inventaris Barang** yang dibangun menggunakan **Next.js App Router**, **TypeScript**, **TailwindCSS**, **shadcn/ui**, dan **React Hooks**.  
+Proyek ini dibuat sebagai jawaban untuk **Tes Frontend Developer** sesuai ketentuan yang diberikan.
 
-First, run the development server:
+## 🚀 Fitur Utama
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### 1. List Barang
+
+- Tabel inventaris dengan tampilan modern (shadcn/ui)
+- Menampilkan nama barang, stok, status, tanggal update terakhir, aksi
+
+### 2. Tambah Barang Baru
+
+- Dialog (Modal) shadcn/ui
+- Validasi form (zod)
+- Update realtime tanpa reload
+
+### 3. Update Stok Barang
+
+- Tambah stok
+- Kurangi stok
+- Validasi stok tidak negatif
+
+### 4. Filter & Sorting
+
+- Search realtime
+- Sort by nama, stok, atau tanggal
+- Sort order ASC/DESC
+
+### 5. Statistik Inventaris
+
+- StatCards dengan ringkasan data
+
+---
+
+## 🛠️ Teknologi
+
+- Next.js 16 App Router
+- TypeScript
+- TailwindCSS
+- shadcn/ui
+- react-hook-form + zod
+- lucide-react
+- moment.js
+- sonner (toast notification)
+
+---
+
+## 📂 Struktur Folder
+
+```
+inventory-app/
+│
+├── app/
+│   └── page.tsx
+│   └── layout.tsx
+├──components
+│   └── inventory/
+│       ├── InventoryTable.tsx
+│       ├── InventoryFilters.tsx
+│       ├── AddItemDialog.tsx
+│       ├── StatCards.tsx
+├── ui                              # shadcn/ui components ui
+├── NavLinks.tsx
+│
+├── lib/
+│   └── item.ts
+│   └── store.ts
+│   └── utils.ts
+│
+└── public/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ⚙️ Menjalankan Proyek
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Download project : https://github.com/bagusizzanm/inventory-management
+2. Install dependency :
+   ```bash
+   npm install
+   npm run dev
+   ```
+3. Lalu buka: http://localhost:3000/
 
-## Learn More
+## 📊 Penjelasan Komponen
 
-To learn more about Next.js, take a look at the following resources:
+#### AddItemDialog : Form tambah barang, validasi, toast.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+#### InventoryFilters : Search + sorting.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+#### InventoryTable : Tabel utama + aksi stok + dialog hapus.
 
-## Deploy on Vercel
+#### StatCards : UI untuk card.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
