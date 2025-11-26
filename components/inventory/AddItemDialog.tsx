@@ -66,7 +66,7 @@ export const AddItemDialog = ({ onAddItem }: AddItemDialogProps) => {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button className="gap-2 bg-teal-500 text-white hover:bg-teal-700 transition-colors duration-200">
+        <Button className="gap-2 bg-blue-500 text-white hover:bg-blue-700 transition-colors duration-200">
           <Plus className="h-4 w-4" />
           Tambah Barang
         </Button>

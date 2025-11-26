@@ -72,7 +72,7 @@ export const InventoryTable = ({
     } else {
       return (
         <Badge className="bg-teal-100 text-teal-700 hover:shadow-sm transition-shadow">
-          Tersedia
+          Ready
         </Badge>
       );
     }
@@ -124,19 +124,17 @@ export const InventoryTable = ({
                   <Button
                     size="sm"
                     onClick={() => handleAddStock(item.id)}
-                    className="gap-1 bg-blue-400 hover:bg-blue-500 transition-all"
+                    className="gap-1 bg-teal-500 hover:bg-teal-600 transition-all"
                   >
                     <Plus className="size-3" />
-                    Tambah
                   </Button>
                   <Button
                     size="sm"
                     onClick={() => handleReduceStock(item.id, item.stock)}
-                    className="gap-1 bg-amber-50 text-amber-700 hover:bg-amber-100 transition-all "
+                    className="gap-1 bg-amber-100 text-amber-700 hover:bg-amber-200 transition-colors disabled:cursor-not-allowed"
                     disabled={item.stock === 0}
                   >
                     <Minus className="size-3" />
-                    Kurangi
                   </Button>
                   <AlertDialog>
                     <AlertDialogTrigger asChild>

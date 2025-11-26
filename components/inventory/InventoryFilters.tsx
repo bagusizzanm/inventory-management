@@ -40,13 +40,11 @@ export const InventoryFilters = ({
       </div>
       <div className="flex gap-2">
         <Select value={sortBy} onValueChange={onSortByChange}>
-          <SelectTrigger className="w-[180px] border-0">
+          <SelectTrigger className="w-[180px] border-slate-200">
             <SelectValue placeholder="Urutkan berdasarkan" />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="name" className="text-slate-300">
-              Nama
-            </SelectItem>
+            <SelectItem value="name">Nama</SelectItem>
             <SelectItem value="stock">Stok</SelectItem>
             <SelectItem value="date">Tanggal Update</SelectItem>
           </SelectContent>
